@@ -1,0 +1,6 @@
+.env
+backups/
+*.mp4
+*.mov
+config.restore.php
+users.csv

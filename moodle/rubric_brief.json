@@ -1,0 +1,9 @@
+{"name":"Digital Governance Comparison Brief (PTDT v1.0)","levels":["Insufficient <50%","Sufficient 50-69%","Good 70-89%","Excellent 90-100%"],
+"note":"Weights 20/25/20/20/5/10 = 100%. Moodle rubric points: use 100 max; set level points to the weight x level midpoint (e.g. 20 -> 0/11/16/19). Check that the total converts to the same percentages.",
+"criteria":[
+{"name":"Data and comparison table","weight":20,"levels":["Data missing, wrong or not sourced.","Some values missing or not sourced.","Values correct with minor omissions in sources.","All EGDI values and components correct, sourced and dated; clear table."]},
+{"name":"Comparison using concepts","weight":25,"levels":["Description only; no concepts.","Mostly descriptive; few concepts.","Differences explained; concepts used, some loosely.","Three key differences, each explained with a precise Module 3 concept."]},
+{"name":"Risk analysis incl. gender/inclusion","weight":20,"levels":["No clear risk or no evidence.","Risk named with little evidence.","Risk defined and supported with some evidence.","Risk clearly defined, supported by disaggregated evidence, causes and effects analysed."]},
+{"name":"Recommendations","weight":20,"levels":["No recommendations or not linked to analysis.","General measures without actor or indicator.","Feasible measures; indicators partly missing.","2-3 specific, feasible measures with actor and measurable indicator."]},
+{"name":"Global framework","weight":5,"levels":["Missing or wrong.","Framework named only.","Framework correct; link partly explained.","Framework accurately described and clearly linked to the risk."]},
+{"name":"Structure, clarity, sources","weight":10,"levels":["Unstructured; sources missing.","Hard to follow in places; several citation errors.","Clear; minor citation errors.","Concise, follows the template, correct APA 7, >=5 sources."]}]}

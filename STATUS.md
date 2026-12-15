@@ -1,0 +1,3 @@
+# What is done / what still needs a human
+DONE (generated, partly tested): docker-compose + Dockerfile + Caddy/Nginx configs, install/backup/restore scripts, GIFT question bank (15/15 verified against source), users CSV generator, rubric spec (weights sum 100), pilot analytics script (tested on synthetic data), mapping table, course structure sheet, templates.
+NOT DONE (needs your environment/people): running/testing Docker (no Docker here), real Moodle config, H5P authoring (.h5p exports), .mbz backup, WebVTT subtitles (videos excluded), edX review (needs enrolment), pilot with real/other-team students, demo video, report text, prompt logs (must record your own real LLM use).

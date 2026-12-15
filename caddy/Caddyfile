@@ -1,0 +1,7 @@
+# Local test: Caddy issues a self-signed cert for "localhost". For a public domain Caddy gets Let's Encrypt automatically.
+{$MOODLE_HOST:localhost} {
+	encode gzip
+	reverse_proxy web:80 {
+		header_up X-Forwarded-Proto https
+	}
+}

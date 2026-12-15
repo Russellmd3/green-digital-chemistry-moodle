@@ -48,7 +48,13 @@
 
 # docker compose exec -u www-data php sh
 
-# \# INSTALL COMMAND: to be completed from scripts/install.sh
+# cd /var/www/html
+
+# php admin/cli/install.php --lang=en --wwwroot="$MOODLE\_URL" --dataroot=/var/www/moodledata --dbtype=pgsql --dbhost=db --dbname="$POSTGRES\_DB" --dbuser="$POSTGRES\_USER" --dbpass="$POSTGRES\_PASSWORD" --fullname="GDTD-501 Moodle" --shortname="GDTD" --adminuser="$MOODLE\_ADMIN\_USER" --adminpass="$MOODLE\_ADMIN\_PASS" --adminemail="$MOODLE\_ADMIN\_EMAIL" --agree-license --non-interactive
+
+# grep -q sslproxy config.php || sed -i '/require\_once/i $CFG->sslproxy = true;' config.php
+
+# grep -n sslproxy config.php
 
 # exit
 
@@ -126,7 +132,7 @@
 
 # 
 
-# The `backup` container runs `scripts/backup.sh` daily into `backups\\<timestamp>` (db.dump and moodledata.tar.gz, 7 days kept). Run one by hand:
+# The `backup` container runs `scripts/backup.sh` daily into `backups\\\\<timestamp>` (db.dump and moodledata.tar.gz, 7 days kept). Run one by hand:
 
 # 
 

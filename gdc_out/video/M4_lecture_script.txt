@@ -1,0 +1,18 @@
+Video lecture 4: From signal to decision
+Expected duration: 9 min
+
+Outline:
+- The sense-to-verify loop (2 min)
+- Measurement chain, calibration, uncertainty (2 min)
+- Sampling and the Nyquist criterion (2 min)
+- Edge computing and PID control for energy savings (3 min)
+
+Key narration points:
+1. Welcome to Module 4. Sensors are the eyes of a green and digital laboratory.
+2. Think of one loop: sense, communicate, interpret, decide, act, and verify.
+3. A sensor turns a physical quantity into an electrical signal. We condition it, convert it to numbers and then calibrate it against a known reference.
+4. Calibration and uncertainty tell us how far we can trust a reading.
+5. To capture a signal we must sample faster than twice its highest frequency. Otherwise we get aliasing.
+6. Edge computing processes data close to the sensor. Less data is sent, and an alarm can be raised immediately.
+7. A PID controller reduces overshoot. A heater that overshoots wastes energy.
+8. Finally, remember that the digital system itself uses energy and needs maintenance and security.

@@ -1,0 +1,100 @@
+$CATEGORY: $course$/top/Final-exam
+
+::F1::[html]An E-factor of about 60 is most typical of {
+=the pharmaceutical industry
+~oil refining
+~bulk chemicals
+~bulk fuels
+####Pharmaceuticals typically run at 25 to 100 or more.
+}
+
+::F2::[html]What is the atom economy (%) of the addition C2H4 + H2 giving C2H6? {
+#100:0
+####All reactant atoms end up in the product, so atom economy is 100 %.
+}
+
+::F3::[html]Which comparison is methodologically biased? {
+=A cradle-to-grave study of option A against a gate-to-gate study of option B
+~Two cradle-to-gate studies using the same functional unit
+~Two cradle-to-grave studies
+~Two studies with the same boundary and unit
+####Boundaries and functional units must be the same.
+}
+
+::F4::[html]Using the Module 2 data, how much larger is the total GWP of the hexane route (238.15) than the scCO2 route (122.25), in kg CO2-eq? {
+#115.9:0.05
+####238.15 - 122.25 \= 115.90 kg CO2-eq.
+}
+
+::F5::[html]An Analytical Eco-Scale score of 62 means the method is {
+=acceptable
+~excellent
+~poor
+~invalid
+####Scores of 50 to 75 are acceptable.
+}
+
+::F6::[html]GAPI gives a single numerical score. {
+FALSE
+####GAPI is a visual colour pictogram. AGREE and the Eco-Scale give numbers.
+}
+
+::F7::[html]A lamp of 60 W is switched off by a control rule for 4 h per day over 30 days. How much energy is saved in kWh? {
+#7.2:0.05
+####60 W x 4 h x 30 \= 7200 Wh \= 7.2 kWh.
+}
+
+::F8::[html]Which is the correct order of the monitoring loop? {
+=Sense, communicate, interpret, decide, act, verify
+~Decide, sense, act, interpret, verify, communicate
+~Act, sense, verify, decide, communicate, interpret
+~Communicate, act, sense, verify, decide, interpret
+####The loop in Module 4 is sense, communicate, interpret, decide, act, verify.
+}
+
+::F9::[html]A model has training R2 of 0.95 and test R2 of 0.30. The best next step is to {
+=reduce model complexity or improve validation and data
+~report the training score only
+~add more layers
+~stop reporting the test score
+####The gap shows overfitting. Simplify the model, collect more data or revisit the split.
+}
+
+::F10::[html]A dataset is more reusable when its source, version and licence are documented. {
+TRUE
+####This is the Reusable and Findable part of FAIR.
+}
+
+::F11::[html]A schedule that calibrates all sensors every month to prevent errors is an example of {
+=quality assurance
+~quality control
+~data deletion
+~edge computing
+####QA is planned to prevent errors; QC checks data for errors.
+}
+
+::F12::[html]Match the spatial data with the best data model. {
+=Satellite image -> Raster
+=Elevation grid -> Raster
+=River line -> Vector
+=Sampling point -> Vector
+####Raster for continuous surfaces; vector for discrete features.
+}
+
+::F13::[html]Which acronym describes methods that score options against several weighted criteria? {
+=MCDA
+####Multi-criteria decision analysis.
+}
+
+::F14::[html]Which analysis helps avoid a regrettable substitution when moving to a bio-based solvent? {
+=Life-cycle assessment
+~A single yield measurement
+~Boiling-point measurement only
+~Cost estimate only
+####LCA shows whether a burden is only moved elsewhere.
+}
+
+::F15::[html]The most sustainable solvent can be no solvent at all. {
+TRUE
+####Avoiding the solvent is the ideal, although it is often not possible.
+}

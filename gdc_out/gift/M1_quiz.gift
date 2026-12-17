@@ -1,0 +1,58 @@
+$CATEGORY: $course$/top/M1-quiz
+
+::M1-Q1::[html]Which measure reduces the <b>hazard</b> itself rather than exposure? {
+=Replacing a toxic solvent with ethanol
+~Fitting a scrubber on a storage vent
+~Issuing respirators to staff
+~Moving offices away from the solvent store
+####Substitution removes the hazard. Scrubbers, respirators and buffer zones control exposure to a hazard that remains.
+}
+
+::M1-Q2::[html]Where does green chemistry sit in the waste-management hierarchy? {
+=At the top\: prevention at source
+~At the base\: treatment and disposal
+~Between recycling and energy recovery
+~Outside the hierarchy
+####Green chemistry intervenes at the design stage, which is the most preferred tier.
+}
+
+::M1-Q3::[html]Process mass intensity (PMI) equals {
+=the E-factor plus one
+~the E-factor minus one
+~atom economy divided by yield
+~the mass of solvent only
+####PMI \= total input mass / product mass \= E-factor + 1.
+}
+
+::M1-Q4::[html]A reaction with 100 % yield is always green. {
+FALSE
+####Yield ignores atoms that end up in by-products. A 100 % yield route can still have low atom economy and high waste.
+}
+
+::M1-Q5::[html]Rearrangement reactions have an atom economy of 100 %. {
+TRUE
+####All reactant atoms appear in the product in a rearrangement.
+}
+
+::M1-Q6::[html]Match each metric with what it measures. {
+=Atom economy -> MW of product divided by sum of MW of reactants
+=E-factor -> kg of waste per kg of product
+=PMI -> total input mass per unit of product
+=Yield -> actual product divided by theoretical product
+####Atom economy is a property of the equation; E-factor and PMI are measured from the mass ledger.
+}
+
+::M1-Q7::[html]Name the 1998 book by Anastas and Warner that set out the twelve principles (first words of the title are enough\: Green ____ \: Theory and Practice). Give the missing word. {
+=Chemistry
+####The book is Green Chemistry\: Theory and Practice (1998).
+}
+
+::M1-Q8::[html]A process makes 40 kg of product and generates 1000 kg of waste. What is its E-factor (kg waste per kg product)? {
+#25:0.1
+####E-factor \= 1000 / 40 \= 25, typical of fine chemicals or pharmaceuticals.
+}
+
+::M1-Q9::[html]Esterification\: CH3COOH (60.05) + C2H5OH (46.07) gives ethyl acetate (88.11) + H2O. What is the atom economy in percent? {
+#83.0:0.5
+####AE \= 88.11 / (60.05 + 46.07) x 100 \= 83.0 %. The water is the by-product.
+}

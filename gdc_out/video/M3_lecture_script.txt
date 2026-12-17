@@ -1,0 +1,19 @@
+Video lecture 3: Measuring the greenness of a method
+Expected duration: 10 min
+
+Outline:
+- Why green analytical metrics exist (2 min)
+- Atom economy of a derivatisation, worked example (3 min)
+- Eco-Scale, GAPI and AGREE compared (3 min)
+- E-factor, PMI and reading the results (2 min)
+
+Key narration points:
+1. Welcome to Module 3. How do we know that an analytical method is green?
+2. The principles give direction, but we need numbers and pictures to compare methods.
+3. First, atom economy. Take esterification of benzoic acid with methanol. The product weighs 136.15, the reactants 154.16. The atom economy is 88.3 percent.
+4. Next, the Analytical Eco-Scale. Start at 100 and subtract penalty points for reagents, energy and waste. Above 75 is excellent.
+5. GAPI uses a coloured pictogram. It is quick to read but not numerical.
+6. AGREE scores the twelve principles from zero to one and draws a clock-like pictogram.
+7. Use at least two tools, and remember that none of them sees everything.
+8. Then add E-factor and PMI to describe material efficiency.
+9. In the lab you will score two extraction methods and propose a redesign.

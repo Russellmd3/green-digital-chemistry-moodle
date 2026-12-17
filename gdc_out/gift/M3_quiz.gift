@@ -1,0 +1,58 @@
+$CATEGORY: $course$/top/M3-quiz
+
+::M3-Q1::[html]In the Analytical Eco-Scale, an ideal green method scores {
+=100 points
+~0 points
+~1 point
+~75 points
+####Penalty points are subtracted from 100.
+}
+
+::M3-Q2::[html]Which tool gives a 0 to 1 score based on the 12 principles of green analytical chemistry? {
+=AGREE
+~GAPI
+~NEMI
+~BAGI
+####AGREE transforms the 12 principles into a unified 0 to 1 scale.
+}
+
+::M3-Q3::[html]What does GAPI add compared with the Eco-Scale? {
+=A visual colour pictogram of the whole procedure
+~A single numerical score
+~A cost estimate
+~A life-cycle inventory
+####GAPI uses green, yellow and red fields. It is visual but not quantitative.
+}
+
+::M3-Q4::[html]A method with an Eco-Scale score of 80 is considered excellent. {
+TRUE
+####Scores above 75 indicate excellent greenness.
+}
+
+::M3-Q5::[html]Atom economy depends on the percentage yield obtained in the laboratory. {
+FALSE
+####Atom economy depends only on the balanced equation, not on the yield.
+}
+
+::M3-Q6::[html]Match each metric with its feature. {
+=Analytical Eco-Scale -> Penalty points subtracted from 100
+=GAPI -> Colour-coded pictogram
+=AGREE -> Score from 0 to 1 with user weights
+=PMI -> Total input mass per unit of product
+####Each metric answers a different question; use several together.
+}
+
+::M3-Q7::[html]Name the dichloromethane-based traditional extraction method used as Method A in the lab (one word). {
+=Soxhlet
+####Method A is a conventional Soxhlet extraction.
+}
+
+::M3-Q8::[html]A method receives 14 penalty points for reagents, 2 for energy and 11 for waste. What is its Analytical Eco-Scale score? {
+#73:0
+####Score \= 100 - (14 + 2 + 11) \= 73, which is acceptable (50 to 75).
+}
+
+::M3-Q9::[html]Methyl esterification of benzoic acid\: C7H6O2 (122.12) + CH3OH (32.04) gives C8H8O2 (136.15) + H2O. What is the atom economy in percent? {
+#88.3:0.3
+####AE \= 136.15 / (122.12 + 32.04) x 100 \= 88.3 %.
+}

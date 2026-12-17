@@ -1,0 +1,629 @@
+{
+ "course": {
+  "fullname": "Green and Digital Chemistry",
+  "shortname": "GDC-EGE",
+  "summary_file": "pages/00_course_home.html"
+ },
+ "sections": [
+  {
+   "name": "Start here: welcome, rules and diagnostic test",
+   "summary": "<p>Watch the welcome video, read the rules, take the diagnostic test (not graded) and introduce yourself.</p>",
+   "items": [
+    {
+     "type": "page",
+     "name": "Course description",
+     "file": "pages/00_course_home.html"
+    },
+    {
+     "type": "page",
+     "name": "Welcome and course rules",
+     "file": "pages/01_welcome_rules.html"
+    },
+    {
+     "type": "h5p",
+     "name": "Welcome video (interactive, with English subtitles)",
+     "file": "h5p/00_Welcome_interactive_video.h5p"
+    },
+    {
+     "type": "forum",
+     "name": "Introduce yourself",
+     "text": "<p>Post a short introduction: your background, what you hope to learn, and one green-chemistry practice you already know about. Reply to at least two classmates.</p>"
+    },
+    {
+     "type": "choice",
+     "name": "Poll: Why are you taking this course?",
+     "options": [
+      "To improve my laboratory practice",
+      "For research or thesis work",
+      "For my job or industry",
+      "For policy or consulting",
+      "General interest in sustainability"
+     ]
+    },
+    {
+     "type": "quiz",
+     "name": "Diagnostic test (not graded)",
+     "gift": "gift/00_diagnostic.gift",
+     "cat": "Diagnostic",
+     "grade": 0,
+     "due": null,
+     "attempts": 0,
+     "formative": true
+    }
+   ]
+  },
+  {
+   "name": "Module 1: Introduction to Green Chemistry",
+   "summary": "<p><b>Goals:</b></p><ul><li>Argue, using a worked example, why designing a hazard out is preferable to containing it.</li><li>Classify a safety measure as addressing hazard or exposure.</li><li>Position an intervention on the waste-management hierarchy and justify the placement.</li><li>Calculate atom economy, E-factor and PMI and state what each metric cannot see.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M1 Introduction: goals, key concepts and schedule",
+     "file": "pages/M1_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 1: Why green chemistry starts at the drawing board",
+     "file": "pages/M1_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M1 Lecture notes: Introduction to Green Chemistry",
+     "file": "pages/M1_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M1 e-Textbook (Egerton University)",
+     "file": "resources/M1_eTextbook.docx"
+    },
+    {
+     "type": "resource",
+     "name": "M1 Slide deck",
+     "file": "resources/M1_slides.pptx"
+    },
+    {
+     "type": "resource",
+     "name": "M1 Practical manual (student copy)",
+     "file": "resources/M1_Lab_Manual_student_copy.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M1 Lecture slides: Introduction to Green Chemistry",
+     "file": "h5p/M1_01_course_presentation.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M1: Hazard or exposure?",
+     "file": "h5p/M1_02_dnd_hazard_or_exposure.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M1: The twelve principles as questions",
+     "file": "h5p/M1_03_dialogcards_twelve_principles.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M1: Which principle is hardest to apply in your setting?",
+     "options": [
+      "Prevention",
+      "Atom economy",
+      "Safer solvents",
+      "Energy efficiency",
+      "Renewable feedstocks",
+      "Catalysis",
+      "Real-time analysis"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M1: Hazard or exposure in your own lab",
+     "text": "<p>Choose one chemical, solvent or procedure you have used. In 150 to 250 words: (1) name the hazard, (2) list two ways it was controlled, (3) say whether each control reduced the hazard or only exposure, (4) suggest one design-out alternative. Then reply to two classmates and challenge one classification with evidence.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 1
+    },
+    {
+     "type": "assign",
+     "name": "Lab M1: Hazard or exposure? (case study)",
+     "file": "assignments/M1_assignment.html",
+     "rubric": "M1",
+     "week": 1,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M1: Introduction to Green Chemistry",
+     "gift": "gift/M1_quiz.gift",
+     "cat": "M1-quiz",
+     "grade": 100,
+     "week": 1,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 1
+  },
+  {
+   "name": "Module 2: Life-Cycle Assessment and Green Solvents",
+   "summary": "<p><b>Goals:</b></p><ul><li>Explain life-cycle thinking and identify environmental burden-shifting in a chemical process.</li><li>Define a functional unit and system boundary and read a life-cycle inventory.</li><li>Use Hansen Solubility Parameters and EHS criteria to screen solvents.</li><li>Recommend a solvent using several criteria and state the main uncertainties.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M2 Introduction: goals, key concepts and schedule",
+     "file": "pages/M2_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 2: Looking at the whole life cycle",
+     "file": "pages/M2_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M2 Lecture notes: Life-Cycle Assessment and Green Solvents",
+     "file": "pages/M2_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M2 e-Textbook (Egerton University)",
+     "file": "resources/M2_eTextbook.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M2: Order the four LCA phases",
+     "file": "h5p/M2_01_sort_lca_phases.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M2: Sort the solvents",
+     "file": "h5p/M2_02_dnd_solvent_tiers.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M2: System boundaries and functional unit",
+     "file": "h5p/M2_03_blanks_system_boundaries.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M2: Which criterion would you weight most when choosing a solvent?",
+     "options": [
+      "Toxicity and health",
+      "Global warming potential",
+      "Energy demand",
+      "Cost",
+      "Technical performance",
+      "Safety (flammability)"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M2: Has the burden moved?",
+     "text": "<p>Find one product that is marketed as a greener replacement (a bio-based solvent, a bio-plastic, a water-based paint). In 150 to 250 words say which life-cycle stage improves and which stage could get worse. State what data you would need to decide. Respond to two classmates.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 2
+    },
+    {
+     "type": "assign",
+     "name": "Lab M2: Solvent screening and life-cycle comparison",
+     "file": "assignments/M2_assignment.html",
+     "rubric": "M2",
+     "week": 2,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M2: Life-Cycle Assessment and Green Solvents",
+     "gift": "gift/M2_quiz.gift",
+     "cat": "M2-quiz",
+     "grade": 100,
+     "week": 2,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 2
+  },
+  {
+   "name": "Module 3: Green Analytical Chemistry and Atom Economy",
+   "summary": "<p><b>Goals:</b></p><ul><li>Apply the twelve principles to the design of an analytical method.</li><li>Calculate atom economy for derivatisation reactions and link it to waste.</li><li>Score a method with the Analytical Eco-Scale and interpret GAPI and AGREE results.</li><li>Calculate E-factor and PMI for an analytical procedure and propose a greener redesign.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M3 Introduction: goals, key concepts and schedule",
+     "file": "pages/M3_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 3: Measuring the greenness of a method",
+     "file": "pages/M3_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M3 Lecture notes: Green Analytical Chemistry and Atom Economy",
+     "file": "pages/M3_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M3 e-Textbook (Egerton University)",
+     "file": "resources/M3_eTextbook.docx"
+    },
+    {
+     "type": "resource",
+     "name": "M3 Slide deck",
+     "file": "resources/M3_slides.pptx"
+    },
+    {
+     "type": "resource",
+     "name": "M3 Practical manual (student copy)",
+     "file": "resources/M3_Lab_Manual_student_copy.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M3 Lecture slides: Green Analytical Chemistry and Atom Economy",
+     "file": "h5p/M3_01_course_presentation.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M3: Inside the Analytical Eco-Scale",
+     "file": "h5p/M3_02_hotspots_ecoscale.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M3: Check your understanding (metrics)",
+     "file": "h5p/M3_03_questionset_metrics.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M3: Which greenness tool will you use first?",
+     "options": [
+      "Analytical Eco-Scale",
+      "GAPI",
+      "AGREE",
+      "E-factor and PMI",
+      "I will combine several"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M3: Which metric would you trust?",
+     "text": "<p>A colleague says their method is green because its AGREE score is 0.83. In 150 to 250 words, say what else you would ask to see (GAPI, Eco-Scale, E-factor, performance data) and why a single score can mislead. Reply to two classmates.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 3
+    },
+    {
+     "type": "assign",
+     "name": "Lab M3: Eco-Scale, E-factor and PMI workbook",
+     "file": "assignments/M3_assignment.html",
+     "rubric": "M3",
+     "week": 3,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M3: Green Analytical Chemistry and Atom Economy",
+     "gift": "gift/M3_quiz.gift",
+     "cat": "M3-quiz",
+     "grade": 100,
+     "week": 3,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 3
+  },
+  {
+   "name": "Module 4: Sensors, Monitoring and Automation",
+   "summary": "<p><b>Goals:</b></p><ul><li>Explain how a physical quantity becomes a digital measurement and name likely error sources.</li><li>Interpret a calibration relationship and justify a sampling rate.</li><li>Design a sensor-monitoring architecture that balances data quality, latency and energy use.</li><li>Propose an automation loop that reduces energy or material waste.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M4 Introduction: goals, key concepts and schedule",
+     "file": "pages/M4_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 4: From signal to decision",
+     "file": "pages/M4_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M4 Lecture notes: Sensors, Monitoring and Automation",
+     "file": "pages/M4_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M4 e-Textbook (Egerton University)",
+     "file": "resources/M4_eTextbook.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M4: Order the monitoring loop",
+     "file": "h5p/M4_01_sort_monitoring_loop.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M4: Anatomy of a monitoring system",
+     "file": "h5p/M4_02_hotspots_architecture.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M4: Which part of the monitoring loop worries you most?",
+     "options": [
+      "Sensor accuracy and calibration",
+      "Sampling and data volume",
+      "Network energy use",
+      "Control tuning",
+      "Cybersecurity and data governance"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M4: A sensor that would save resources in your institution",
+     "text": "<p>Describe one measurement (for example lab lighting, fume-hood use, freezer temperature, water pH) that could be monitored to save energy or material. In 150 to 250 words state the measurand, the required accuracy and sampling rate, and the decision rule. Comment on two classmates&#39; designs, focusing on the data-quality risks.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 4
+    },
+    {
+     "type": "assign",
+     "name": "Lab M4: Build a green monitoring loop",
+     "file": "assignments/M4_assignment.html",
+     "rubric": "M4",
+     "week": 4,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M4: Sensors, Monitoring and Automation",
+     "gift": "gift/M4_quiz.gift",
+     "cat": "M4-quiz",
+     "grade": 100,
+     "week": 4,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 4
+  },
+  {
+   "name": "Module 5: Artificial Intelligence and Machine Learning in Chemistry",
+   "summary": "<p><b>Goals:</b></p><ul><li>Distinguish artificial intelligence, machine learning and deep learning.</li><li>Choose a molecular representation for a prediction task.</li><li>Curate a dataset to FAIR standards and document its provenance.</li><li>Train and evaluate a model honestly, avoiding overfitting, and weigh its benefit against its computational cost.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M5 Introduction: goals, key concepts and schedule",
+     "file": "pages/M5_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 5: Using AI like any other instrument",
+     "file": "pages/M5_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M5 Lecture notes: Artificial Intelligence and Machine Learning in Chemistry",
+     "file": "pages/M5_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M5 e-Textbook (Egerton University)",
+     "file": "resources/M5_eTextbook.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M5: Can you trust this model?",
+     "file": "h5p/M5_01_branching_trust_the_model.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M5: Summary of honest evaluation",
+     "file": "h5p/M5_02_summary_evaluation.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M5: Where would you apply machine learning first?",
+     "options": [
+      "Predicting solvent properties",
+      "Predicting toxicity",
+      "Optimising reaction conditions",
+      "Interpreting spectra",
+      "Estimating LCA impacts"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M5: Would you trust this model?",
+     "text": "<p>A paper reports an R squared of 0.98 for predicting solubility, but does not say how the data were split. In 150 to 250 words list the questions you would ask, and explain why a high score alone is not evidence. Respond to two classmates.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 5
+    },
+    {
+     "type": "assign",
+     "name": "Lab M5: Build and evaluate a QSAR model",
+     "file": "assignments/M5_assignment.html",
+     "rubric": "M5",
+     "week": 5,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M5: Artificial Intelligence and Machine Learning in Chemistry",
+     "gift": "gift/M5_quiz.gift",
+     "cat": "M5-quiz",
+     "grade": 100,
+     "week": 5,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 5
+  },
+  {
+   "name": "Module 6: Environmental Surveillance and Digital Monitoring",
+   "summary": "<p><b>Goals:</b></p><ul><li>Design a low-power conceptual IoT network for environmental data collection.</li><li>Clean, visualise and interpret environmental monitoring data.</li><li>Describe how remote sensing and GIS are used to follow land cover, vegetation and water.</li><li>Turn environmental data into sustainability indicators and decision-support outputs.</li></ul>",
+   "items": [
+    {
+     "type": "page",
+     "name": "M6 Introduction: goals, key concepts and schedule",
+     "file": "pages/M6_01_intro.html"
+    },
+    {
+     "type": "page",
+     "name": "Video lecture 6: Watching an ecosystem with data",
+     "file": "pages/M6_02_video.html"
+    },
+    {
+     "type": "page",
+     "name": "M6 Lecture notes: Environmental Surveillance and Digital Monitoring",
+     "file": "pages/M6_03_notes.html"
+    },
+    {
+     "type": "resource",
+     "name": "M6 e-Textbook (Egerton University)",
+     "file": "resources/M6_eTextbook.docx"
+    },
+    {
+     "type": "h5p",
+     "name": "M6: Raster or vector?",
+     "file": "h5p/M6_01_dnd_raster_vector.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M6: Mark the words",
+     "file": "h5p/M6_02_mark_the_words.h5p"
+    },
+    {
+     "type": "h5p",
+     "name": "M6: Check your understanding",
+     "file": "h5p/M6_03_questionset_surveillance.h5p"
+    },
+    {
+     "type": "choice",
+     "name": "Poll M6: Which environmental threat would you monitor first in your region?",
+     "options": [
+      "Water quality",
+      "Air quality",
+      "Land-use change",
+      "Flooding",
+      "Biodiversity loss"
+     ]
+    },
+    {
+     "type": "forum",
+     "name": "Forum M6: Who should see the data?",
+     "text": "<p>Imagine a public dashboard for water quality in your area. In 150 to 250 words, say which three indicators you would show, who needs to be alerted when a threshold is crossed, and how citizens could contribute data. Reply to two classmates and note one privacy or equity concern.</p><p><b>Participation criteria (1.5 %):</b> initial post on time and on topic (0.5), two substantive replies (0.5), use of evidence and citation (0.5).</p>",
+     "week": 6
+    },
+    {
+     "type": "assign",
+     "name": "Lab M6: Environmental dashboard and surveillance design",
+     "file": "assignments/M6_assignment.html",
+     "rubric": "M6",
+     "week": 6,
+     "gcat": "Practical assignments"
+    },
+    {
+     "type": "quiz",
+     "name": "Quiz M6: Environmental Surveillance and Digital Monitoring",
+     "gift": "gift/M6_quiz.gift",
+     "cat": "M6-quiz",
+     "grade": 100,
+     "week": 6,
+     "attempts": 2,
+     "gcat": "Module quizzes"
+    }
+   ],
+   "week": 6
+  },
+  {
+   "name": "Final project and final exam",
+   "summary": "<p>Integrate what you learned in a final project, then take the final exam. Submit the draft outline first to get feedback.</p>",
+   "items": [
+    {
+     "type": "assign",
+     "name": "Final project: draft outline for feedback (ungraded)",
+     "file": "assignments/F_draft.html",
+     "rubric": null,
+     "week": 7,
+     "grade": 0
+    },
+    {
+     "type": "assign",
+     "name": "Final project: Integrated green and digital assessment",
+     "file": "assignments/F_final_project.html",
+     "rubric": "FINAL",
+     "week": 8,
+     "gcat": "Final project"
+    },
+    {
+     "type": "quiz",
+     "name": "Final exam",
+     "gift": "gift/07_final_exam.gift",
+     "cat": "Final-exam",
+     "grade": 100,
+     "week": 8,
+     "attempts": 1,
+     "gcat": "Final exam",
+     "limit": 3600
+    }
+   ]
+  },
+  {
+   "name": "Closing: reflection and evaluation",
+   "summary": "<p>Reflect on what changed in your practice and evaluate the course anonymously.</p>",
+   "items": [
+    {
+     "type": "assign",
+     "name": "Reflection: what changed in how I think about chemistry",
+     "file": "assignments/F_reflection.html",
+     "rubric": null,
+     "week": 8,
+     "grade": 10,
+     "gradepass": 5,
+     "gcat": "Required (not weighted)"
+    },
+    {
+     "type": "feedback",
+     "name": "Course evaluation (anonymous)",
+     "qs": [
+      "The learning outcomes were clear.",
+      "The module activities helped me learn.",
+      "The workload matched the stated hours.",
+      "The feedback I received was useful.",
+      "The H5P activities were engaging."
+     ],
+     "open": [
+      "What worked best?",
+      "What should change?"
+     ]
+    }
+   ]
+  }
+ ],
+ "gradecats": [
+  [
+   "Module quizzes",
+   15
+  ],
+  [
+   "Practical assignments",
+   36
+  ],
+  [
+   "Forum participation",
+   9
+  ],
+  [
+   "Final project",
+   25
+  ],
+  [
+   "Final exam",
+   15
+  ],
+  [
+   "Required (not weighted)",
+   0
+  ]
+ ],
+ "forum_participation": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
+}

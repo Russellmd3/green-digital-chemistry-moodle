@@ -1,0 +1,14 @@
+Welcome video script (about 96 s). Record your own voice-over, or use this as a teleprompter script.
+
+[  0.0-  6.3s] Welcome to Green and Digital Chemistry, a course from Egerton University.
+[  6.3- 14.8s] Chemistry is excellent at making molecules, and less good at cleaning up the mess it leaves.
+[ 14.8- 23.3s] Green chemistry asks us to design waste and hazard out, before the first flask is filled.
+[ 23.3- 30.9s] Digital tools such as sensors, data and machine learning help us measure and improve.
+[ 30.9- 39.8s] You will work through six modules, one each week, followed by a final project and an exam.
+[ 39.8- 48.7s] Module 1 introduces the twelve principles and the metrics. Module 2 looks at life cycles and solvents.
+[ 48.7- 56.3s] Module 3 measures the greenness of analytical methods. Module 4 adds sensors and automation.
+[ 56.3- 63.9s] Module 5 uses artificial intelligence responsibly. Module 6 monitors the environment with digital tools.
+[ 63.9- 72.4s] Every module has a video lecture, interactive activities, a quiz, a practical assignment and a forum.
+[ 72.4- 80.0s] You will be assessed through quizzes, assignments, forums, a final project and an exam.
+[ 80.0- 87.6s] Start with the diagnostic test, introduce yourself in the forum, and take the poll.
+[ 87.6- 96.1s] We are glad you are here. Let us design chemistry that is safe, efficient and smart.

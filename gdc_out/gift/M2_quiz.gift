@@ -1,0 +1,58 @@
+$CATEGORY: $course$/top/M2-quiz
+
+::M2-Q1::[html]What is environmental burden-shifting? {
+=An improvement in one impact that creates or moves another impact
+~Moving a factory to another country
+~Replacing a solvent with a more expensive one
+~A change in the system boundary of an LCA
+####Burden-shifting can be spatial, temporal or between environmental compartments.
+}
+
+::M2-Q2::[html]A system boundary that starts at raw-material extraction and ends at the factory gate is called {
+=cradle-to-gate
+~gate-to-gate
+~cradle-to-grave
+~grave-to-cradle
+####Cradle-to-gate stops when the product leaves the production facility.
+}
+
+::M2-Q3::[html]Which LCA type evaluates the consequences of a decision, using marginal data? {
+=Consequential LCA
+~Attributional LCA
+~Gate-to-gate LCA
+~Hansen LCA
+####Consequential LCA models changes in supply chains and markets caused by a decision.
+}
+
+::M2-Q4::[html]Hansen Solubility Parameters give a complete description of solubility. {
+FALSE
+####HSP is a screening approach. Temperature, concentration, impurities and specific interactions also matter.
+}
+
+::M2-Q5::[html]The same system boundary should be used for every option that is compared. {
+TRUE
+####Different boundaries produce biased conclusions.
+}
+
+::M2-Q6::[html]Match the LCA phase with its role. {
+=Goal and scope -> Defines purpose, functional unit and boundary
+=Inventory (LCI) -> Collects material, energy and emission flows
+=Impact assessment (LCIA) -> Converts flows into impact indicators
+=Interpretation -> Draws conclusions and checks uncertainty
+####The four phases follow ISO 14040/14044.
+}
+
+::M2-Q7::[html]The quantitative basis used to normalise inputs and outputs in an LCA is called the functional ____ . Give the missing word. {
+=unit
+####The functional unit allows fair comparison, for example 100 kg of extract.
+}
+
+::M2-Q8::[html]Using the table in the Module 2 page, what is the total GWP of the hexane route (kg CO2-eq)? {
+#238.15:0.05
+####42.00 + 29.25 + 29.40 + 137.50 \= 238.15 kg CO2-eq.
+}
+
+::M2-Q9::[html]What is the total GWP of the ethyl lactate route (kg CO2-eq)? {
+#115.05:0.05
+####26.40 + 19.50 + 68.60 + 0.55 \= 115.05 kg CO2-eq.
+}

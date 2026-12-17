@@ -1,0 +1,18 @@
+Video lecture 5: Using AI like any other instrument
+Expected duration: 10 min
+
+Outline:
+- AI, ML and deep learning (2 min)
+- Data, FAIR and representations (3 min)
+- Overfitting with a three-model example (3 min)
+- Green AI and responsible use (2 min)
+
+Key narration points:
+1. Welcome to Module 5. Treat machine learning as an instrument: it needs calibration, validation and honesty.
+2. Deep learning is part of machine learning, which is part of artificial intelligence.
+3. Chemical data must be turned into numbers. We use SMILES, descriptors, fingerprints and graphs.
+4. Good data are findable, accessible, interoperable and reusable. Document where each data point came from.
+5. Supervised learning needs labels. Unsupervised learning finds groups.
+6. Now look at overfitting. A model with training R squared of 0.99 and test R squared of 0.41 has memorised the data.
+7. Bayesian optimisation can reduce the number of experiments, saving reagents and time.
+8. But training a large model also costs energy. Weigh the benefit against the cost, and keep a human in the loop.

@@ -4,3 +4,9 @@ backups/
 *.mov
 config.restore.php
 users.csv
+
+# secrets and local-only
+.env
+users.csv
+config.restore.php
+backups/

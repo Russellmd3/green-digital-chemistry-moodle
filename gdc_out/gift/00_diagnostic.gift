@@ -1,0 +1,57 @@
+$CATEGORY: $course$/top/Diagnostic
+
+::D1::[html]What is the molar mass of water in g/mol (to one decimal place)? {
+#18.0:0.2
+####H2O \= 2 x 1.008 + 15.999 \= 18.02 g/mol.
+}
+
+::D2::[html]Dichloromethane is a volatile organic solvent. {
+TRUE
+####Yes, and it has health and environmental concerns. We return to this in Modules 1 and 3.
+}
+
+::D3::[html]Which of these is a renewable feedstock? {
+=Lignocellulosic biomass
+~Crude oil
+~Natural gas
+~Coal
+####Biomass is renewable on a human time scale; the others are fossil.
+}
+
+::D4::[html]A reaction gives 8.0 g of product; the theoretical yield is 10.0 g. What is the percentage yield? {
+#80:0.5
+####8.0 / 10.0 x 100 \= 80 %.
+}
+
+::D5::[html]GHS pictograms on a chemical label belong to {
+=the Globally Harmonized System of classification and labelling
+~a laboratory safety rota
+~a green-metric software
+~the periodic table
+####GHS is the international system for hazard communication.
+}
+
+::D6::[html]What is the mean of 2, 4, 6 and 8? {
+#5:0
+####(2 + 4 + 6 + 8) / 4 \= 5.
+}
+
+::D7::[html]Name the gas produced, with water, when a hydrocarbon burns completely. {
+=carbon dioxide
+=CO2
+=co2
+####Complete combustion gives carbon dioxide and water.
+}
+
+::D8::[html]Match the unit with the quantity. {
+=kWh -> Energy
+=mg/L -> Concentration
+=Hz -> Frequency
+=kg -> Mass
+####Units are used throughout the course.
+}
+
+::D9::[html]A higher score on training data always proves that a model is better. {
+FALSE
+####Held-out performance is what counts. We study this in Module 5.
+}

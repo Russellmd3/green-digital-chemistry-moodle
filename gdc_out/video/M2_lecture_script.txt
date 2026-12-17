@@ -1,0 +1,19 @@
+Video lecture 2: Looking at the whole life cycle
+Expected duration: 10 min
+
+Outline:
+- Burden-shifting with three examples (2 min)
+- The four LCA phases, functional unit, boundaries (3 min)
+- Choosing a solvent: HSP, EHS and MCDA (3 min)
+- Reading the hexane, ethyl lactate and scCO2 table (2 min)
+
+Key narration points:
+1. Welcome to Module 2. A greener choice in one place can be a problem in another.
+2. Replacing an organic solvent with water reduces air emissions, but it can create more aqueous waste to treat.
+3. Life-cycle assessment follows four phases: goal and scope, inventory, impact assessment, and interpretation.
+4. The functional unit says what we compare, for example one hundred kilograms of extract.
+5. The system boundary says what we include. It must be the same for every option.
+6. For solvents we screen compatibility with Hansen parameters, then check environment, health and safety.
+7. Finally we combine criteria with weights in a multi-criteria decision.
+8. Look at the table. Hexane has the largest total because of VOC emissions. Supercritical CO2 has no solvent burden but uses a lot of electricity.
+9. Always ask where the burden went, and how uncertain the data are.

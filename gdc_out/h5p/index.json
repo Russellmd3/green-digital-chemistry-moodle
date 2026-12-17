@@ -1,0 +1,87 @@
+[
+ {
+  "file": "M1_01_course_presentation.h5p",
+  "type": "H5P.CoursePresentation",
+  "title": "M1 Lecture slides: Introduction to Green Chemistry"
+ },
+ {
+  "file": "M1_02_dnd_hazard_or_exposure.h5p",
+  "type": "H5P.DragQuestion",
+  "title": "M1: Hazard or exposure?"
+ },
+ {
+  "file": "M1_03_dialogcards_twelve_principles.h5p",
+  "type": "H5P.Dialogcards",
+  "title": "M1: The twelve principles as questions"
+ },
+ {
+  "file": "M2_01_sort_lca_phases.h5p",
+  "type": "H5P.SortParagraphs",
+  "title": "M2: Order the four LCA phases"
+ },
+ {
+  "file": "M2_02_dnd_solvent_tiers.h5p",
+  "type": "H5P.DragQuestion",
+  "title": "M2: Sort the solvents"
+ },
+ {
+  "file": "M2_03_blanks_system_boundaries.h5p",
+  "type": "H5P.Blanks",
+  "title": "M2: System boundaries and functional unit"
+ },
+ {
+  "file": "M3_01_course_presentation.h5p",
+  "type": "H5P.CoursePresentation",
+  "title": "M3 Lecture slides: Green Analytical Chemistry and Atom Economy"
+ },
+ {
+  "file": "M3_02_hotspots_ecoscale.h5p",
+  "type": "H5P.ImageHotspots",
+  "title": "M3: Inside the Analytical Eco-Scale"
+ },
+ {
+  "file": "M3_03_questionset_metrics.h5p",
+  "type": "H5P.QuestionSet",
+  "title": "M3: Check your understanding (metrics)"
+ },
+ {
+  "file": "M4_01_sort_monitoring_loop.h5p",
+  "type": "H5P.SortParagraphs",
+  "title": "M4: Order the monitoring loop"
+ },
+ {
+  "file": "M4_02_hotspots_architecture.h5p",
+  "type": "H5P.ImageHotspots",
+  "title": "M4: Anatomy of a monitoring system"
+ },
+ {
+  "file": "M5_01_branching_trust_the_model.h5p",
+  "type": "H5P.BranchingScenario",
+  "title": "M5: Can you trust this model?"
+ },
+ {
+  "file": "M5_02_summary_evaluation.h5p",
+  "type": "H5P.Summary",
+  "title": "M5: Summary of honest evaluation"
+ },
+ {
+  "file": "M6_01_dnd_raster_vector.h5p",
+  "type": "H5P.DragQuestion",
+  "title": "M6: Raster or vector?"
+ },
+ {
+  "file": "M6_02_mark_the_words.h5p",
+  "type": "H5P.MarkTheWords",
+  "title": "M6: Mark the words"
+ },
+ {
+  "file": "M6_03_questionset_surveillance.h5p",
+  "type": "H5P.QuestionSet",
+  "title": "M6: Check your understanding"
+ },
+ {
+  "file": "00_Welcome_interactive_video.h5p",
+  "type": "H5P.InteractiveVideo",
+  "title": "Welcome: Green and Digital Chemistry (interactive video)"
+ }
+]

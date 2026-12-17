@@ -1,0 +1,816 @@
+{
+ "M1": [
+  {
+   "criterion": "Hazard/exposure classification (30 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 30,
+     "text": "All measures correct; ambiguous cases flagged and explained"
+    },
+    {
+     "label": "Good",
+     "points": 24,
+     "text": "Almost all correct; a few unjustified"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 18,
+     "text": "About half correct; weak reasons"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Mostly incorrect or missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Justification and ambiguous items (20 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Clear one-sentence reasons; both readings argued for ambiguous items"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Reasons present but thin"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Reasons repeated or vague"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "No reasons"
+    }
+   ]
+  },
+  {
+   "criterion": "Argument for designing hazards out (30 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 30,
+     "text": "Uses Bhopal, inventory and a counter-argument; cites both sources"
+    },
+    {
+     "label": "Good",
+     "points": 24,
+     "text": "Uses Bhopal and inventory; counter-argument weak"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 18,
+     "text": "General argument; few specifics"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "No argument or off-topic"
+    }
+   ]
+  },
+  {
+   "criterion": "Distinction of the three fields (10 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 10,
+     "text": "Three roles clearly different and tied to the scenario"
+    },
+    {
+     "label": "Good",
+     "points": 8,
+     "text": "Roles mostly correct"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 6,
+     "text": "Roles blurred"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Structure, clarity and citation (10 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 10,
+     "text": "Well organised, correct citations"
+    },
+    {
+     "label": "Good",
+     "points": 8,
+     "text": "Minor lapses"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 6,
+     "text": "Frequent lapses"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Disorganised, no citations"
+    }
+   ]
+  }
+ ],
+ "M2": [
+  {
+   "criterion": "LCA calculation and chart",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Totals correct, chart clear and labelled"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Minor arithmetic or labelling errors"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Several errors; chart hard to read"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing or mostly wrong"
+    }
+   ]
+  },
+  {
+   "criterion": "Identification of burden-shifting",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Dominant contributors and a specific burden-shift explained"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Contributors correct; shift general"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Contributors partly correct"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Not identified"
+    }
+   ]
+  },
+  {
+   "criterion": "Multi-criteria scoring and weights",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Criteria justified, weights explicit, calculation correct"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Calculation correct; justification thin"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Weights or scores unexplained"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Recommendation and uncertainty",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Clear recommendation, two limitations, a validation experiment"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Recommendation clear; limitations partial"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Recommendation without limitations"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "No recommendation"
+    }
+   ]
+  }
+ ],
+ "M3": [
+  {
+   "criterion": "Eco-Scale penalties and scores (Part A)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 30,
+     "text": "All penalties and scores correct; bands interpreted"
+    },
+    {
+     "label": "Good",
+     "points": 24,
+     "text": "Minor errors in one or two penalties"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 18,
+     "text": "Several errors; interpretation weak"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing or incorrect"
+    }
+   ]
+  },
+  {
+   "criterion": "E-factor and PMI with visible formulas (Part B)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Correct values, formulas visible, sector placed"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Correct values; formulas partly hidden"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "One metric wrong"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Blind spots and extra evidence (Part C)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Names energy source, hazard and footprint; asks for specific evidence"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Names some blind spots"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Generic statement"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Atom-economy interpretation (Part D)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 10,
+     "text": "Correct and linked to waste"
+    },
+    {
+     "label": "Good",
+     "points": 8,
+     "text": "Mostly correct"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 6,
+     "text": "Partly correct"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Presentation and referencing",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 10,
+     "text": "Clear, labelled, referenced"
+    },
+    {
+     "label": "Good",
+     "points": 8,
+     "text": "Minor lapses"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 6,
+     "text": "Frequent lapses"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Disorganised"
+    }
+   ]
+  }
+ ],
+ "M4": [
+  {
+   "criterion": "Block diagram and sensor specification",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Complete chain; specifications justified"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Chain complete; some specifications unjustified"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Chain incomplete"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Calibration, uncertainty and sampling",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Calibration shown, uncertainty quantified, sampling rate justified"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Calibration shown; uncertainty or sampling weak"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Mentioned but not applied"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Control rule and before/after comparison",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Clear rule; before and after compared with numbers"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Rule clear; comparison qualitative"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Rule unclear"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Sustainability assessment",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Considers energy, materials, maintenance and data footprint"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Considers two or three of them"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Superficial"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  }
+ ],
+ "M5": [
+  {
+   "criterion": "Problem framing and green relevance (10 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 10,
+     "text": "Question well posed; green benefit stated"
+    },
+    {
+     "label": "Good",
+     "points": 8,
+     "text": "Question clear; benefit vague"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 6,
+     "text": "Question unclear"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Data curation and provenance (20 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Sources, versions, exclusions and licences documented; FAIR applied"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Most documented"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Partly documented"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Not documented"
+    }
+   ]
+  },
+  {
+   "criterion": "Representation and model choice (15 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 15,
+     "text": "Justified against alternatives, with baseline"
+    },
+    {
+     "label": "Good",
+     "points": 12,
+     "text": "Justified; no baseline"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 9,
+     "text": "Asserted only"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Validation and honest evaluation (25 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Appropriate split, train and test metrics, limitations stated"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Split sound; limitations partial"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Single score reported"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "No validation"
+    }
+   ]
+  },
+  {
+   "criterion": "Green reasoning and reproducibility (30 %)",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 30,
+     "text": "Benefit weighed against cost; code and seeds archived"
+    },
+    {
+     "label": "Good",
+     "points": 24,
+     "text": "One of the two is strong"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 18,
+     "text": "Weak on both"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  }
+ ],
+ "M6": [
+  {
+   "criterion": "Dashboard design and thresholds",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Clear layout, justified KPIs and thresholds, working prototype"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Good layout; thresholds weakly justified"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Prototype incomplete"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Architecture and data pipeline",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Sensors, power, edge and QA/QC all specified and consistent"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Most elements specified"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Elements listed without links"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Sustainability and indicators",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Indicators measurable and tied to decisions; footprint of the system considered"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Indicators measurable; footprint not considered"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "Indicators vague"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Community, policy action and ethics",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 25,
+     "text": "Alert chain, citizen role, privacy and equity addressed"
+    },
+    {
+     "label": "Good",
+     "points": 20,
+     "text": "Alert chain and citizen role"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 15,
+     "text": "One of them"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  }
+ ],
+ "FINAL": [
+  {
+   "criterion": "Problem definition and green metrics",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Process described precisely; all metrics correct with formulas"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Minor errors in metrics"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Several errors or missing metrics"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Alternatives, LCA and burden-shifting",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Two alternatives, HSP/EHS and GWP comparison, burden-shift explained"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Alternatives compared; burden-shift general"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Alternatives listed without evidence"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Monitoring and digital design",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Sensor loop and data-quality plan justified; ML use critically assessed"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Design present; justification thin"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Design vague"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Recommendation, uncertainty and validation",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Clear recommendation, uncertainties and validation experiment"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Recommendation clear; uncertainty partial"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Recommendation unsupported"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Missing"
+    }
+   ]
+  },
+  {
+   "criterion": "Communication and referencing",
+   "levels": [
+    {
+     "label": "Excellent",
+     "points": 20,
+     "text": "Clear structure, figures carry the argument, correct citations"
+    },
+    {
+     "label": "Good",
+     "points": 16,
+     "text": "Minor lapses"
+    },
+    {
+     "label": "Satisfactory",
+     "points": 12,
+     "text": "Frequent lapses"
+    },
+    {
+     "label": "Insufficient",
+     "points": 0,
+     "text": "Disorganised"
+    }
+   ]
+  }
+ ]
+}

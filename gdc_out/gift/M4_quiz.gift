@@ -1,0 +1,58 @@
+$CATEGORY: $course$/top/M4-quiz
+
+::M4-Q1::[html]What is the purpose of calibration? {
+=To relate sensor output to known reference values
+~To increase the sampling rate
+~To encrypt data
+~To reduce battery use
+####Calibration shows how output maps to the true quantity and supports an uncertainty estimate.
+}
+
+::M4-Q2::[html]What is a main benefit of edge computing in a monitoring network? {
+=Less raw data is transmitted and alerts are faster
+~It removes the need for sensors
+~It guarantees perfect accuracy
+~It stores all data in the cloud
+####Local filtering and classification reduce latency and network traffic.
+}
+
+::M4-Q3::[html]Which problem occurs when a signal is sampled too slowly? {
+=Aliasing
+~Overshoot
+~Saturation of the battery
+~Over-calibration
+####Undersampling folds high frequencies into false lower frequencies.
+}
+
+::M4-Q4::[html]A well-tuned PID controller can save energy by reducing overshoot. {
+TRUE
+####Overshoot wastes energy and increases thermal stress.
+}
+
+::M4-Q5::[html]Digital monitoring systems have no environmental footprint of their own. {
+FALSE
+####Devices, networks and data centres use energy and materials. Weigh them against the benefits.
+}
+
+::M4-Q6::[html]Match each term with its meaning. {
+=Measurand -> The physical quantity being measured
+=Transducer -> Converts one form of energy or signal into another
+=Anti-aliasing filter -> Removes frequencies above half the sampling rate
+=Digital twin -> Virtual model updated by live data
+####These terms describe the measurement chain and the digital layer.
+}
+
+::M4-Q7::[html]Name the sampling-rate criterion that requires sampling above twice the highest signal frequency (one word, a surname). {
+=Nyquist
+####The Nyquist criterion states fs must exceed 2 x fmax.
+}
+
+::M4-Q8::[html]A vibration signal has fmax \= 250 Hz. What is twice fmax in Hz (the Nyquist limit)? {
+#500:0
+####2 x 250 \= 500 Hz; sample faster than this, with margin.
+}
+
+::M4-Q9::[html]A sensor follows V \= 0.020 x T + 0.40 (V in volts, T in degrees Celsius). It reads 1.00 V. What is T in degrees Celsius? {
+#30:0.1
+####T \= (1.00 - 0.40) / 0.020 \= 30 degrees Celsius.
+}

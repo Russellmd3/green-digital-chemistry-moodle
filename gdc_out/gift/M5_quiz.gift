@@ -1,0 +1,59 @@
+$CATEGORY: $course$/top/M5-quiz
+
+::M5-Q1::[html]Which statement is correct? {
+=Deep learning is a subset of machine learning
+~Machine learning is a subset of deep learning
+~AI is a subset of deep learning
+~Machine learning is unrelated to AI
+####AI contains ML, and ML contains deep learning.
+}
+
+::M5-Q2::[html]A model has a training R2 of 0.99 and a test R2 of 0.41. This suggests {
+=overfitting
+~underfitting
+~a well-calibrated model
+~data leakage is impossible
+####A large gap between training and held-out performance is the signature of overfitting.
+}
+
+::M5-Q3::[html]Predicting whether a compound is toxic or non-toxic is an example of {
+=supervised classification
+~unsupervised clustering
+~supervised regression
+~reinforcement learning
+####The label is a category, so it is classification.
+}
+
+::M5-Q4::[html]FAIR stands for findable, accessible, interoperable and reusable. {
+TRUE
+####FAIR principles help build trustworthy datasets.
+}
+
+::M5-Q5::[html]A higher training score always means a better model. {
+FALSE
+####Only held-out performance shows how the model generalises.
+}
+
+::M5-Q6::[html]Match the learning paradigm with an example. {
+=Supervised regression -> Predicting aqueous solubility
+=Supervised classification -> Labelling compounds toxic or non-toxic
+=Unsupervised -> Clustering compounds by similarity
+=Reinforcement -> Learning reaction conditions by trial and reward
+####The paradigm depends on whether labels exist and what is predicted.
+}
+
+::M5-Q7::[html]Name the line notation that writes a molecule as a text string (acronym, 6 letters). {
+=SMILES
+=smiles
+####SMILES strings encode molecular structure as text.
+}
+
+::M5-Q8::[html]In 5-fold cross-validation on 200 compounds, how many compounds are in each test fold? {
+#40:0
+####200 / 5 \= 40.
+}
+
+::M5-Q9::[html]A grid search needs 60 experiments. Bayesian optimisation finds a comparable optimum in 15. What percentage of experiments is saved? {
+#75:0.5
+####(60 - 15) / 60 x 100 \= 75 %.
+}

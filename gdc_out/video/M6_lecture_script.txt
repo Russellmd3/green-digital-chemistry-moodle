@@ -1,0 +1,18 @@
+Video lecture 6: Watching an ecosystem with data
+Expected duration: 9 min
+
+Outline:
+- Why continuous surveillance (2 min)
+- Sensors, IoT and remote sensing (3 min)
+- Data quality, raster versus vector (2 min)
+- Dashboards and early warning (2 min)
+
+Key narration points:
+1. Welcome to Module 6. We move from taking a sample to watching a system.
+2. Low-power sensors send data over networks such as LoRaWAN, even from remote reserves.
+3. Satellites cover wide areas. Drones are better for a small, local event such as an oil spill.
+4. In a GIS, raster data are grids of cells and vector data are points, lines and polygons.
+5. Quality assurance prevents errors. Quality control checks for them.
+6. A dashboard shows key indicators, a map and an alert log. Thresholds trigger a warning.
+7. Early warning systems only work if the alert reaches the people who must act.
+8. Remember that field validation and community knowledge stay essential.

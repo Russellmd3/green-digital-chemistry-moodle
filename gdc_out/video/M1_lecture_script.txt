@@ -1,0 +1,19 @@
+Video lecture 1: Why green chemistry starts at the drawing board
+Expected duration: 9 min
+
+Outline:
+- Bhopal as a design failure (2 min)
+- Hazard versus exposure and the waste hierarchy (2 min)
+- The twelve principles as design questions (2 min)
+- Atom economy, E-factor and PMI with one worked example (3 min)
+
+Key narration points:
+1. Welcome to Module 1. We start with a hard question: why did the Bhopal disaster happen?
+2. In 1984 a plant stored a large inventory of a very toxic chemical because its route needed it. The failure was in the design.
+3. Risk depends on two things, hazard and exposure. Safety equipment reduces exposure. Green chemistry reduces the hazard itself.
+4. The waste hierarchy ranks choices: prevent first, then minimise, reuse, recover energy, and last of all treat and dispose.
+5. In 1998 Anastas and Warner published twelve principles. Read them as questions a designer asks, not as a checklist.
+6. Atom economy asks how many of the atoms you buy end up in the product. It depends only on the equation.
+7. The E-factor measures kilograms of waste per kilogram of product. Process mass intensity is the E-factor plus one.
+8. For example, benzene to maleic anhydride has an atom economy of 43 percent, even at full yield.
+9. In this module you will classify safety measures, climb the hierarchy and calculate the metrics. Let us begin.

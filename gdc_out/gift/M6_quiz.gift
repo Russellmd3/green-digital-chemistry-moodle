@@ -1,0 +1,58 @@
+$CATEGORY: $course$/top/M6-quiz
+
+::M6-Q1::[html]Why might a scientist choose a drone rather than a satellite for a local oil spill? {
+=Finer detail and flexible timing over a small area
+~Drones cover whole continents
+~Satellites cannot see water
+~Drones need no operator
+####Drones give high-resolution data on demand for local events.
+}
+
+::M6-Q2::[html]Which technology suits low-power, long-range sensors in a remote reserve? {
+=LoRaWAN
+~Wired Ethernet
+~HDMI
+~Bluetooth Classic at 100 m
+####LoRaWAN is designed for low-power wide-area networks.
+}
+
+::M6-Q3::[html]Vector data in a GIS are best for representing {
+=discrete features such as rivers and boundaries
+~continuous surfaces such as satellite images
+~database passwords
+~only text labels
+####Vector data use points, lines and polygons; raster data use grids.
+}
+
+::M6-Q4::[html]Quality control (QC) is the planned process that prevents errors from entering data. {
+FALSE
+####That describes quality assurance (QA). QC checks and detects errors in the data.
+}
+
+::M6-Q5::[html]Digital monitoring should replace field observation completely. {
+FALSE
+####Field measurements and expert interpretation remain essential for validation.
+}
+
+::M6-Q6::[html]Match each tool with its role. {
+=Dashboard -> Shows KPIs, a map and alerts
+=Early warning system -> Triggers alerts to people who must act
+=GIS -> Stores and analyses spatial data
+=Citizen science -> Adds observations from the public
+####Together these tools turn data into action.
+}
+
+::M6-Q7::[html]What does the abbreviation EWS stand for in environmental monitoring? (answer\: Early ____ System) {
+=Warning
+####EWS means Early Warning System.
+}
+
+::M6-Q8::[html]A sensor should send 288 readings per day (every 5 minutes) but only 270 arrive. What is the data completeness in percent? {
+#93.75:0.05
+####270 / 288 x 100 \= 93.75 %.
+}
+
+::M6-Q9::[html]Weights\: cost 0.40, accuracy 0.35, power 0.25. Sensor B scores 9, 6 and 7. What is its weighted score? {
+#7.45:0.01
+####0.40 x 9 + 0.35 x 6 + 0.25 x 7 \= 3.60 + 2.10 + 1.75 \= 7.45.
+}

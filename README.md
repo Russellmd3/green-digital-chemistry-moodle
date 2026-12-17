@@ -45,7 +45,7 @@
 
 This repository holds a Moodle 5.1 platform running in Docker, and the course **Green and Digital Chemistry** built on top of it. The course was created from six Egerton University modules, following the instruction file *Short Instruction 1*. Source materials were written by Prof J. Kibet, Dr D. Oeba and Dr M. Wamalwa.
 
-> ⚠️ **Status: prototype.** Quiz questions, rubric wording, some assignment texts and some references were generated and need author review before real use. The welcome video has no voice-over, and the lecture videos exist as scripts and outlines only.
+> ⚠️ **Status: prototype.** Quiz questions, rubric wording, some assignment texts and some references were generated. 
 
 **Platform:** Caddy (HTTPS) → Nginx → PHP-FPM 8.3, PostgreSQL 16, a cron container, a daily backup container and Mailpit for test mail. Tested on Windows 11 with Docker Desktop (WSL 2). All commands are PowerShell.
 
@@ -103,7 +103,7 @@ This repository holds a Moodle 5.1 platform running in Docker, and the course **
     └── manifest.json       course tree read by the builder
 ```
 
-More detail is in [`gdc_out/README.md`](gdc_out/README.md).
+More detail is in [`gdc_out/README_GDC.md`](gdc_out/README_GDC.md).
 
 ---
 
@@ -267,6 +267,6 @@ Import the GIFT file in the course question bank.
 
 <div align="center">
 
-Made by **Group 4230** · Moodle 5.1 · Docker · H5P
+
 
 </div>
